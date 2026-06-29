@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.local
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Notebook/runtime artifacts
+.ipynb_checkpoints/
+outputs/
+checkpoints/
+models/
+wandb/
+
+# Keep final evaluation artifacts if downloaded from Colab
+!evaluation_results.json
+!confusion_matrix.png
